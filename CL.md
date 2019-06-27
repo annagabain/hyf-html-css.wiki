@@ -1,7 +1,4 @@
-Welcome to the hyf-html-css wiki!
-Here I will collect my solutions I found worth noting down for further reference
-
-* some command_line_solutions
+Some command_line_solutions
 
 pwd - print working directory (show location)
 
