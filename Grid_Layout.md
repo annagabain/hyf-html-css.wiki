@@ -1,6 +1,6 @@
 .wrapper {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 100px 100px;
     grid-gap: 10px;
 }
