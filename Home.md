@@ -5,4 +5,4 @@ Here I will collect my solutions I found worth noting down for further reference
 * [Flexbox](https://github.com/AaaaT/hyf-html-css/wiki/Flexbox)
 * [Grid](https://github.com/AaaaT/hyf-html-css/wiki/Grid_Layout)
 * [Floats](https://github.com/AaaaT/hyf-html-css/wiki/Floats)
-[more info about CSS Layouts ](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
+* [more info about CSS Layouts ](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
